@@ -13,16 +13,18 @@
 
 body {
     background: #FFFFFF;
-    font-family: TTLakes;
+    font-family: 'TTLakes', sans-serif;
     font-weight: 500;
 }
 
 .icon {
     width: 40px;
     height: 40px;
+    display: block;
 }
 .logo {
     width: 97px;
+    display: block;
 }
 
 .sidebar {
@@ -42,34 +44,96 @@ body {
 }
 
 
-.sidebar-menu {
-    margin: 15px;
+
+.sidebar-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px 0 28px;
 }
-.sidebar-menu__nav {
-    display: block;
+.navigations {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.navigation {
     list-style: none;
 }
-.sidebar-menu__item button{
-    background: none;
-    border: none;
-    font-family: TTLakes;
-    font-weight: 500;
-    font-size: 16px;
-    margin: 15px 2px;
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 13px 15px 13px 0; 
+    gap: 12px;
+    color: #1B1C21;
+    cursor: pointer;
+}
+.nav-indicator {
+    display: block;
+    width: 4px;
+    height: 32px;
+    padding: 0;
+    margin: 0;
+    border-radius: 2px;
+    flex-shrink: 0;
 }
 
+.nav-link:hover .nav-indicator {
+    background: #41F6D7;
+}
+.nav-link:hover {
+    color: #7E7E82;
+}
+
+.nav-link, .link {
+    font-family: 'TTLakes', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+
+
 .sidebar-footer {
-    padding: 8px 24px 0;;
+    padding: 24px 24px 28px;
     display: flex;
     flex-direction: column;
-    padding: 1px;
-    gap: 12px;
+    gap: 14px;
 }
-.sidebar-menu__contact {
-    padding: 10px;
-}
-.sidebar-menu__contact--icon {
+.sidebar-footer__contact {
     display: flex;
-    padding: 1px;
-    gap: 25px;
+    flex-direction: column;
+    gap: 8px;
 }
+.sidebar-footer__icon {
+    display: flex;
+    gap: 20px;
+}
+.sidebar-footer__email {
+    font-size: 16px;
+    font-weight: 500;
+}
+.sidebar-footer__phone {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.sidebar-footer__lang {
+    display: flex;
+    gap: 16px;
+}
+.sidebar-footer__lang button{
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    background: none;
+    color: #1B1C21;
+    padding: 0;
+}
+.lang button:hover {
+    color: #7E7E82;
+}
+
+
