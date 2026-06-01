@@ -11,10 +11,12 @@
     font-style: normal;
 }
 
-body {
+html, body {
     background: #FFFFFF;
     font-family: 'TTLakes', sans-serif;
     font-weight: 500;
+    margin: 0;
+    height: 100%;
 }
 
 .icon {
@@ -29,7 +31,8 @@ body {
 
 .sidebar {
     width: 320px;
-    height: 1000px;
+    min-height: 100vh;
+    box-sizing: border-box;
     background: #FFFFFF;
     box-shadow: 5px 5px 52px #0E185033;
     display: flex;
@@ -49,8 +52,7 @@ body {
     display: flex;
     flex: 1;
     flex-direction: column;
-    justify-content: space-between;
-    padding: 8px 0 28px;
+    padding: 8px 0 100px;
 }
 .navigations {
     list-style: none;
